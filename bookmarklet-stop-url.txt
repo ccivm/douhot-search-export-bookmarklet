@@ -1,0 +1,2 @@
+javascript:(()=>{window.douhotStop=1;console.log("[douhot] stop=1");})();
+
